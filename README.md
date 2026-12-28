@@ -6,9 +6,9 @@ I specialize in Human-Computer Interaction (HCI).  CSS ninja to the point browse
 
 Designer by day.  Home Automation nerd & integration maintainer/contributor to [Home Assistant/core](https://github.com/home-assistant/core/) by night.
 
-Civic tech 🇺🇸 can change our society for the better.  Here are some projects I'm working on with local [@CodeForAmerica](https://github.com/codeforamerica) brigades:
-- 🏥 [CodeForBaltimore/Healthcare-Rollcall](https://github.com/CodeForBaltimore/Healthcare-Rollcall)
-- 📒 [NCOpenPass/CampaignFinance](https://github.com/ncopenpass/CampaignFinance)
+Home Assistant Marketplace FunkyBundle:
+1. [MemcardPro](https://github.com/funkybunch/ha-memcardpro) (for the retro gamers in the chat)
+2. [Shark Local](https://github.com/sharkiqlibs/ha-sharklocal)
 
 🎓&nbsp;&nbsp;Graduate of the School of Media Arts & Design (SMAD) at [James Madison University](https://www.jmu.edu/smad/) 🐶
 
