@@ -6,18 +6,21 @@ I specialize in Human-Computer Interaction (HCI).  CSS ninja to the point browse
 
 Designer by day.  Home Automation nerd & integration maintainer/contributor to [Home Assistant/core](https://github.com/home-assistant/core/) by night.
 
-Home Assistant Marketplace FunkyBundle:
+### Home Assistant Marketplace FunkyBundle:
 1. [MemcardPro](https://github.com/funkybunch/ha-memcardpro) (for the retro gamers in the chat)
 2. [Shark Local](https://github.com/sharkiqlibs/ha-sharklocal)
 
+### Nerd background
 🎓&nbsp;&nbsp;Graduate of the School of Media Arts & Design (SMAD) at [James Madison University](https://www.jmu.edu/smad/) 🐶
 
 🏫&nbsp;&nbsp;Human-Computer Interaction (HCI) graduate from [Georgia Tech](https://www.cc.gatech.edu/ms-computer-science-specializations#:~:text=Communications%20%26%20International%20Development-,Human%2DComputer%20Interaction%C2%A0,-Core%20courses%20(6)) 🐝
 
+### Design questline
 🎨&nbsp;&nbsp;Principal UX Designer at [Fidelity](https://fidelity.com/) ✅
 
 If you are interested in my portfolio or would like to get in touch, please visit [markadkins.design](https://markadkins.design).
 
+### Elsewhere online
 You can find me on BlueSky [@mark.adkins.coffee](https://bsky.app/profile/mark.adkins.coffee) and LinkedIn [/in/markadkn](https://www.linkedin.com/in/markadkn).
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C6TEERC)
